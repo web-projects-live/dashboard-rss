@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://web-projects-live.github.io/dashboard-rss/feed.xml</id>
   <title>HA News Feed — Pokémon GO, Brawl Stars &amp; AI</title>
-  <updated>2026-12-04T10:32:00Z</updated>
+  <updated>2026-12-04T19:32:27Z</updated>
   <link rel="alternate" href="https://web-projects-live.github.io/dashboard-rss/"/>
   <link rel="self" href="https://web-projects-live.github.io/dashboard-rss/feed.xml"/>
   <author>
@@ -10,22 +10,11 @@
   </author>
   <subtitle>Aggregated news: Pokémon GO, Brawl Stars &amp; AI</subtitle>
   <entry>
-    <id>https://pokemongolive.com/news/2026_ana_blue</id>
-    <title>⚡ Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/2026_ana_blue"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://pokemongolive.com/news/community-day-december-2026</id>
     <title>⚡ Celebrate the year with every Pokémon from Community Days in 2026!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/community-day-december-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -35,8 +24,8 @@
     <id>https://pokemongolive.com/news/paid-gifts-2026</id>
     <title>⚡ Share the joy with paid gifts coming to Pokémon GO!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/paid-gifts-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -46,8 +35,8 @@
     <id>https://pokemongolive.com/news/go-battle-league-daydream-destinations</id>
     <title>⚡ GO Battle League: Daydream Destinations Update</title>
     <link rel="alternate" href="https://pokemongolive.com/news/go-battle-league-daydream-destinations"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -57,8 +46,8 @@
     <id>https://pokemongolive.com/news/monthly-content-update-dec2026</id>
     <title>⚡ December 2026 Content Update</title>
     <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-dec2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -68,8 +57,8 @@
     <id>https://pokemongolive.com/news/go-pass-december-2026</id>
     <title>⚡ Egg-citing rewards await in GO Pass: December!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/go-pass-december-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -79,8 +68,8 @@
     <id>https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026</id>
     <title>⚡ Explore freely with Choose Your Path Timed Research during Daydream Destinations!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -90,8 +79,8 @@
     <id>https://pokemongolive.com/news/tropical-paradise-2026</id>
     <title>⚡ Make a splash during the Tropical Paradise event in Pokémon GO!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/tropical-paradise-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -101,8 +90,8 @@
     <id>https://pokemongolive.com/news/pokemon-champions-celebration-event-2026</id>
     <title>⚡ Get ready for the Pokémon Champions Celebration Event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-champions-celebration-event-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -112,8 +101,8 @@
     <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
     <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -123,8 +112,8 @@
     <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
     <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -134,8 +123,8 @@
     <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
     <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -145,8 +134,8 @@
     <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
     <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -156,8 +145,8 @@
     <id>https://pokemongolive.com/news/winter-holiday-2026</id>
     <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -167,44 +156,67 @@
     <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
     <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
-    <published>2026-12-04T10:31:59Z</published>
-    <updated>2026-12-04T10:31:59Z</updated>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence</id>
-    <title>🤖 Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks</title>
-    <link rel="alternate" href="https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"/>
-    <published>2026-12-04T00:06:25Z</published>
-    <updated>2026-12-04T00:06:25Z</updated>
-    <summary type="text">At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an &quot;abundant&quot; future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the</summary>
+    <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
+    <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
+    <published>2026-12-04T19:32:26Z</published>
+    <updated>2026-12-04T19:32:26Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</id>
+    <title>🤖 Trump is flip-flopping on Jensen Huang — or is he?</title>
+    <link rel="alternate" href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"/>
+    <published>2026-12-04T18:45:03Z</published>
+    <updated>2026-12-04T18:45:03Z</updated>
+    <summary type="text">President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been &quot;nothing criminal, certainly.&quot; Just one day earlier,</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</id>
-    <title>🤖 Silicon Valley, is this your king?</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"/>
-    <published>2026-12-03T23:15:00Z</published>
-    <updated>2026-12-03T23:15:00Z</updated>
-    <summary type="text">You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba</summary>
+    <id>https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale</id>
+    <title>🤖 Apple’s latest entry-level AirPods are on sale for just $99 today</title>
+    <link rel="alternate" href="https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"/>
+    <published>2026-12-04T17:53:03Z</published>
+    <updated>2026-12-04T17:53:03Z</updated>
+    <summary type="text">Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</id>
-    <title>🤖 Rumors of the encryption AI apocalypse keep coming</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"/>
-    <published>2026-12-03T22:59:14Z</published>
-    <updated>2026-12-03T22:59:14Z</updated>
-    <summary type="text">The warnings have become dire. &quot;Do not ignore this. Do not underestimate it,&quot; Cloudflare CEO Matthew Prince wrote on X. &quot;hearing … it's probably over for [Bitcoin],&quot; read a popular X post. More advanced encryption standards are needed &quot;as soon as possible,&quot; declared a group of some of the world's mo</summary>
+    <id>https://openai.com/index/expanding-ai-access-california-government</id>
+    <title>🤖 Expanding AI access for California’s public servants</title>
+    <link rel="alternate" href="https://openai.com/index/expanding-ai-access-california-government"/>
+    <published>2026-12-04T16:00:00Z</published>
+    <updated>2026-12-04T16:00:00Z</updated>
+    <summary type="text">Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
+    <category term="ai"/>
+    <author>
+      <name>OpenAI Blog</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</id>
+    <title>🤖 DoorDash systems were hacked using ‘automated AI tools’</title>
+    <link rel="alternate" href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"/>
+    <published>2026-12-04T13:57:34Z</published>
+    <updated>2026-12-04T13:57:34Z</updated>
+    <summary type="text">DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using &quot;automated AI tools,&quot; and users who have had their information exposed have</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
@@ -223,30 +235,6 @@
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments</id>
-    <title>🤖 9 big moments from Jensen Huang’s hearing</title>
-    <link rel="alternate" href="https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"/>
-    <published>2026-12-03T21:47:18Z</published>
-    <updated>2026-12-03T21:47:18Z</updated>
-    <summary type="text">Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing</id>
-    <title>🤖 Congress to Jensen: Seriously?</title>
-    <link rel="alternate" href="https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"/>
-    <published>2026-12-03T21:36:56Z</published>
-    <updated>2026-12-03T21:36:56Z</updated>
-    <summary type="text">In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203</id>
     <title>🤖 Seeing the future with enterprise AI</title>
     <link rel="alternate" href="https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"/>
@@ -256,42 +244,6 @@
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming</id>
-    <title>🤖 Twitch’s new CEO says gaming prepared him to become an executive</title>
-    <link rel="alternate" href="https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming"/>
-    <published>2026-12-03T21:33:10Z</published>
-    <updated>2026-12-03T21:33:10Z</updated>
-    <summary type="text">Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled &quot;How Gaming Prepared Me for th</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026</id>
-    <title>🤖 Google’s easy-to-use mesh router is on sale for nearly a third of its usual price</title>
-    <link rel="alternate" href="https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026"/>
-    <published>2026-12-03T21:28:07Z</published>
-    <updated>2026-12-03T21:28:07Z</updated>
-    <summary type="text">When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping […]</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</id>
-    <title>🤖 OpenAI slapped with a human rights complaint over its climate pollution</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"/>
-    <published>2026-12-03T20:22:46Z</published>
-    <updated>2026-12-03T20:22:46Z</updated>
-    <summary type="text">OpenAI is failing to prevent &quot;human rights harms&quot; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is &quot;failing to take adequate action to prevent or mitig</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
@@ -337,18 +289,6 @@
     <published>2026-12-02T20:00:00Z</published>
     <updated>2026-12-02T20:00:00Z</updated>
     <summary type="text">OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/business/customer-stories/leave-a-nest</id>
-    <title>🤖 How Leave a Nest’s CIO caught an outdated slide with his dot</title>
-    <link rel="alternate" href="https://openai.com/business/customer-stories/leave-a-nest"/>
-    <published>2026-12-02T20:00:00Z</published>
-    <updated>2026-12-02T20:00:00Z</updated>
-    <summary type="text">The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</summary>
     <category term="ai"/>
     <author>
       <name>OpenAI Blog</name>
