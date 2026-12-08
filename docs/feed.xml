@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://web-projects-live.github.io/dashboard-rss/feed.xml</id>
   <title>HA News Feed — Pokémon GO, Brawl Stars &amp; AI</title>
-  <updated>2026-12-07T02:18:30Z</updated>
+  <updated>2026-12-08T00:14:28Z</updated>
   <link rel="alternate" href="https://web-projects-live.github.io/dashboard-rss/"/>
   <link rel="self" href="https://web-projects-live.github.io/dashboard-rss/feed.xml"/>
   <author>
@@ -10,22 +10,11 @@
   </author>
   <subtitle>Aggregated news: Pokémon GO, Brawl Stars &amp; AI</subtitle>
   <entry>
-    <id>https://pokemongolive.com/news/community-day-december-2026</id>
-    <title>⚡ Celebrate the year with every Pokémon from Community Days in 2026!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/community-day-december-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://pokemongolive.com/news/paid-gifts-2026</id>
     <title>⚡ Share the joy with paid gifts coming to Pokémon GO!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/paid-gifts-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -35,8 +24,8 @@
     <id>https://pokemongolive.com/news/go-battle-league-daydream-destinations</id>
     <title>⚡ GO Battle League: Daydream Destinations Update</title>
     <link rel="alternate" href="https://pokemongolive.com/news/go-battle-league-daydream-destinations"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -46,8 +35,8 @@
     <id>https://pokemongolive.com/news/monthly-content-update-dec2026</id>
     <title>⚡ December 2026 Content Update</title>
     <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-dec2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -57,8 +46,8 @@
     <id>https://pokemongolive.com/news/go-pass-december-2026</id>
     <title>⚡ Egg-citing rewards await in GO Pass: December!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/go-pass-december-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -68,8 +57,8 @@
     <id>https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026</id>
     <title>⚡ Explore freely with Choose Your Path Timed Research during Daydream Destinations!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -79,8 +68,8 @@
     <id>https://pokemongolive.com/news/tropical-paradise-2026</id>
     <title>⚡ Make a splash during the Tropical Paradise event in Pokémon GO!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/tropical-paradise-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -90,8 +79,8 @@
     <id>https://pokemongolive.com/news/pokemon-champions-celebration-event-2026</id>
     <title>⚡ Get ready for the Pokémon Champions Celebration Event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-champions-celebration-event-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -101,8 +90,8 @@
     <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
     <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -112,8 +101,8 @@
     <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
     <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -123,8 +112,8 @@
     <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
     <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -134,8 +123,8 @@
     <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
     <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -145,8 +134,8 @@
     <id>https://pokemongolive.com/news/winter-holiday-2026</id>
     <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -156,8 +145,8 @@
     <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
     <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -167,95 +156,82 @@
     <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
     <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
-    <published>2026-12-07T02:18:29Z</published>
-    <updated>2026-12-07T02:18:29Z</updated>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</id>
-    <title>🤖 Trump reportedly used TikTok settlement to fund DC arch and ballroom projects</title>
-    <link rel="alternate" href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"/>
-    <published>2026-12-07T01:05:21Z</published>
-    <updated>2026-12-07T01:05:21Z</updated>
-    <summary type="text">The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US T</summary>
+    <id>https://pokemongolive.com/news/new-years-2027</id>
+    <title>⚡ Celebrate the start of 2027 with Pokémon GO’s New Year’s event!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/new-years-2027"/>
+    <published>2026-12-08T00:14:27Z</published>
+    <updated>2026-12-08T00:14:27Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike</id>
+    <title>🤖 Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true</title>
+    <link rel="alternate" href="https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"/>
+    <published>2026-12-07T23:51:17Z</published>
+    <updated>2026-12-07T23:51:17Z</updated>
+    <summary type="text">Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out bas</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</id>
-    <title>🤖 Apple could build an App Store for AI agents</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"/>
-    <published>2026-12-06T19:11:59Z</published>
-    <updated>2026-12-06T19:11:59Z</updated>
-    <summary type="text">We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m</summary>
+    <id>https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale</id>
+    <title>🤖 Amazon’s Echo Time is back down to its Black Friday price</title>
+    <link rel="alternate" href="https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale"/>
+    <published>2026-12-07T20:22:14Z</published>
+    <updated>2026-12-07T20:22:14Z</updated>
+    <summary type="text">Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</id>
-    <title>🤖 YouTube is demonetizing AI music</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"/>
-    <published>2026-12-06T16:21:15Z</published>
-    <updated>2026-12-06T16:21:15Z</updated>
-    <summary type="text">YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th</summary>
+    <id>https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy</id>
+    <title>🤖 The PlayStation 5 is back in stock</title>
+    <link rel="alternate" href="https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy"/>
+    <published>2026-12-07T19:04:46Z</published>
+    <updated>2026-12-07T19:04:46Z</updated>
+    <summary type="text">The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out o</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review</id>
-    <title>🤖 Framework’s Laptop 12 is still flawed but it’s more fun with Linux</title>
-    <link rel="alternate" href="https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"/>
-    <published>2026-12-06T14:00:00Z</published>
-    <updated>2026-12-06T14:00:00Z</updated>
-    <summary type="text">From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Mic</summary>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</id>
+    <title>🤖 Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
+    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"/>
+    <published>2026-12-07T18:26:12Z</published>
+    <updated>2026-12-07T18:26:12Z</updated>
+    <summary type="text">OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing &quot;Interoperable Context&quot; standards that will allow them to share skills</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</id>
-    <title>🤖 Brooklyn art space faces backlash after hosting Palantir holiday party</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"/>
-    <published>2026-12-05T22:46:47Z</published>
-    <updated>2026-12-05T22:46:47Z</updated>
-    <summary type="text">Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li</summary>
+    <id>https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207</id>
+    <title>🤖 What does it mean to be a scientist in a world with AI?</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"/>
+    <published>2026-12-07T14:00:00Z</published>
+    <updated>2026-12-07T14:00:00Z</updated>
+    <summary type="text">Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.</summary>
     <category term="ai"/>
     <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person</id>
-    <title>🤖 Fortnite launches its ‘next era’ with a new way to play</title>
-    <link rel="alternate" href="https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"/>
-    <published>2026-12-05T20:33:04Z</published>
-    <updated>2026-12-05T20:33:04Z</updated>
-    <summary type="text">Epic Games is rebooting Fortnite once again, and the game's &quot;next era,&quot; called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</id>
-    <title>🤖 OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"/>
-    <published>2026-12-05T19:49:32Z</published>
-    <updated>2026-12-05T19:49:32Z</updated>
-    <summary type="text">OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
+      <name>MIT AI News</name>
     </author>
   </entry>
   <entry>
@@ -397,18 +373,6 @@
     <published>2026-11-24T19:30:00Z</published>
     <updated>2026-11-24T19:30:00Z</updated>
     <summary type="text">“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/many-languages-one-common-neural-code-1123</id>
-    <title>🤖 Many languages, one common neural code</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/many-languages-one-common-neural-code-1123"/>
-    <published>2026-11-23T21:15:00Z</published>
-    <updated>2026-11-23T21:15:00Z</updated>
-    <summary type="text">Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.</summary>
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
