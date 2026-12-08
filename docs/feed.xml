@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://web-projects-live.github.io/dashboard-rss/feed.xml</id>
   <title>HA News Feed — Pokémon GO, Brawl Stars &amp; AI</title>
-  <updated>2026-12-08T06:59:36Z</updated>
+  <updated>2026-12-08T22:10:28Z</updated>
   <link rel="alternate" href="https://web-projects-live.github.io/dashboard-rss/"/>
   <link rel="self" href="https://web-projects-live.github.io/dashboard-rss/feed.xml"/>
   <author>
@@ -10,11 +10,23 @@
   </author>
   <subtitle>Aggregated news: Pokémon GO, Brawl Stars &amp; AI</subtitle>
   <entry>
+    <id>https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</id>
+    <title>🤖 Data centers can produce pollution that is detectable from space, MIT study finds</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"/>
+    <published>2026-12-09T19:20:00Z</published>
+    <updated>2026-12-09T19:20:00Z</updated>
+    <summary type="text">Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.</summary>
+    <category term="ai"/>
+    <author>
+      <name>MIT AI News</name>
+    </author>
+  </entry>
+  <entry>
     <id>https://pokemongolive.com/news/paid-gifts-2026</id>
     <title>⚡ Share the joy with paid gifts coming to Pokémon GO!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/paid-gifts-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -24,8 +36,8 @@
     <id>https://pokemongolive.com/news/go-battle-league-daydream-destinations</id>
     <title>⚡ GO Battle League: Daydream Destinations Update</title>
     <link rel="alternate" href="https://pokemongolive.com/news/go-battle-league-daydream-destinations"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -35,8 +47,8 @@
     <id>https://pokemongolive.com/news/monthly-content-update-dec2026</id>
     <title>⚡ December 2026 Content Update</title>
     <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-dec2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -46,8 +58,8 @@
     <id>https://pokemongolive.com/news/go-pass-december-2026</id>
     <title>⚡ Egg-citing rewards await in GO Pass: December!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/go-pass-december-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -57,8 +69,8 @@
     <id>https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026</id>
     <title>⚡ Explore freely with Choose Your Path Timed Research during Daydream Destinations!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -68,8 +80,8 @@
     <id>https://pokemongolive.com/news/tropical-paradise-2026</id>
     <title>⚡ Make a splash during the Tropical Paradise event in Pokémon GO!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/tropical-paradise-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -79,8 +91,8 @@
     <id>https://pokemongolive.com/news/pokemon-champions-celebration-event-2026</id>
     <title>⚡ Get ready for the Pokémon Champions Celebration Event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-champions-celebration-event-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -90,8 +102,8 @@
     <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
     <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -101,8 +113,8 @@
     <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
     <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -112,8 +124,8 @@
     <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
     <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -123,8 +135,8 @@
     <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
     <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -134,8 +146,8 @@
     <id>https://pokemongolive.com/news/winter-holiday-2026</id>
     <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -145,8 +157,8 @@
     <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
     <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -156,8 +168,8 @@
     <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
     <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -167,59 +179,143 @@
     <id>https://pokemongolive.com/news/new-years-2027</id>
     <title>⚡ Celebrate the start of 2027 with Pokémon GO’s New Year’s event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/new-years-2027"/>
-    <published>2026-12-08T06:59:35Z</published>
-    <updated>2026-12-08T06:59:35Z</updated>
+    <published>2026-12-08T22:10:27Z</published>
+    <updated>2026-12-08T22:10:27Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox</id>
-    <title>🤖 Lego is beginning to ship 3D-printed parts, like this working clock gearbox</title>
-    <link rel="alternate" href="https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"/>
-    <published>2026-12-08T00:40:03Z</published>
-    <updated>2026-12-08T00:40:03Z</updated>
-    <summary type="text">The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third</summary>
+    <id>https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208</id>
+    <title>🤖 MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"/>
+    <published>2026-12-08T21:50:00Z</published>
+    <updated>2026-12-08T21:50:00Z</updated>
+    <summary type="text">The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from the other Leinweber institutes and forums to discuss the future of physics.</summary>
+    <category term="ai"/>
+    <author>
+      <name>MIT AI News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</id>
+    <title>🤖 Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
+    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"/>
+    <published>2026-12-08T21:31:00Z</published>
+    <updated>2026-12-08T21:31:00Z</updated>
+    <summary type="text">Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike</id>
-    <title>🤖 Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true</title>
-    <link rel="alternate" href="https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"/>
-    <published>2026-12-07T23:51:17Z</published>
-    <updated>2026-12-07T23:51:17Z</updated>
-    <summary type="text">Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out bas</summary>
+    <id>https://www.theverge.com/tech/1052352/apple-robot-homeview</id>
+    <title>🤖 Apple’s robot HomeView may launch next year</title>
+    <link rel="alternate" href="https://www.theverge.com/tech/1052352/apple-robot-homeview"/>
+    <published>2026-12-08T21:25:51Z</published>
+    <updated>2026-12-08T21:25:51Z</updated>
+    <summary type="text">Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share &quot;design elements&quot; with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale</id>
-    <title>🤖 Amazon’s Echo Time is back down to its Black Friday price</title>
-    <link rel="alternate" href="https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale"/>
-    <published>2026-12-07T20:22:14Z</published>
-    <updated>2026-12-07T20:22:14Z</updated>
-    <summary type="text">Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […</summary>
+    <id>https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline</id>
+    <title>🤖 Brand-new PS5 games can ship on disc in 2028</title>
+    <link rel="alternate" href="https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"/>
+    <published>2026-12-08T20:34:50Z</published>
+    <updated>2026-12-08T20:34:50Z</updated>
+    <summary type="text">Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for thei</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy</id>
-    <title>🤖 The PlayStation 5 is back in stock</title>
-    <link rel="alternate" href="https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy"/>
-    <published>2026-12-07T19:04:46Z</published>
-    <updated>2026-12-07T19:04:46Z</updated>
-    <summary type="text">The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out o</summary>
+    <id>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</id>
+    <title>🤖 DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
+    <link rel="alternate" href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"/>
+    <published>2026-12-08T19:40:46Z</published>
+    <updated>2026-12-08T19:40:46Z</updated>
+    <summary type="text">The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in</summary>
     <category term="ai"/>
     <author>
       <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/news/1052007/data-center-coalition-standards</id>
+    <title>🤖 A data center trade group set new standards for companies</title>
+    <link rel="alternate" href="https://www.theverge.com/news/1052007/data-center-coalition-standards"/>
+    <published>2026-12-08T18:46:52Z</published>
+    <updated>2026-12-08T18:46:52Z</updated>
+    <summary type="text">The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenA</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</id>
+    <title>🤖 Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
+    <link rel="alternate" href="https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"/>
+    <published>2026-12-08T18:21:20Z</published>
+    <updated>2026-12-08T18:21:20Z</updated>
+    <summary type="text">Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &quot;Humanity has lost control, collectively, over the AI we have created.&quot; The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</id>
+    <title>🤖 Canva’s new AI agent can design across its entire platform</title>
+    <link rel="alternate" href="https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"/>
+    <published>2026-12-08T18:00:00Z</published>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <summary type="text">Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/vulnerability-response-with-ai</id>
+    <title>🤖 Scaling a coordinated response to critical vulnerabilities</title>
+    <link rel="alternate" href="https://openai.com/index/vulnerability-response-with-ai"/>
+    <published>2026-12-08T18:00:00Z</published>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <summary type="text">Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</summary>
+    <category term="ai"/>
+    <author>
+      <name>OpenAI Blog</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</id>
+    <title>🤖 Perplexity builds and secures AI search with Codex and Daybreak</title>
+    <link rel="alternate" href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"/>
+    <published>2026-12-08T08:00:00Z</published>
+    <updated>2026-12-08T08:00:00Z</updated>
+    <summary type="text">See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</summary>
+    <category term="ai"/>
+    <author>
+      <name>OpenAI Blog</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/millennium-expands-openai-access</id>
+    <title>🤖 Millennium expands access to OpenAI models and expertise</title>
+    <link rel="alternate" href="https://openai.com/index/millennium-expands-openai-access"/>
+    <published>2026-12-08T05:00:00Z</published>
+    <updated>2026-12-08T05:00:00Z</updated>
+    <summary type="text">Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</summary>
+    <category term="ai"/>
+    <author>
+      <name>OpenAI Blog</name>
     </author>
   </entry>
   <entry>
@@ -259,18 +355,6 @@
     </author>
   </entry>
   <entry>
-    <id>https://openai.com/business/customer-stories/sierra-internal-ai-codex</id>
-    <title>🤖 Sierra completes 3 months of work in 2 days with Codex</title>
-    <link rel="alternate" href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"/>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary type="text">Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</id>
     <title>🤖 Could AI be used to predict pregnancy complications?</title>
     <link rel="alternate" href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"/>
@@ -292,30 +376,6 @@
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/business/customer-stories/intuit</id>
-    <title>🤖 Intuit and OpenAI build NightFalcon to secure complex workflows</title>
-    <link rel="alternate" href="https://openai.com/business/customer-stories/intuit"/>
-    <published>2026-12-03T14:00:00Z</published>
-    <updated>2026-12-03T14:00:00Z</updated>
-    <summary type="text">NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/how-we-measure-alignment</id>
-    <title>🤖 How we measure alignment</title>
-    <link rel="alternate" href="https://openai.com/index/how-we-measure-alignment"/>
-    <published>2026-12-03T12:00:00Z</published>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <summary type="text">We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
     </author>
   </entry>
   <entry>
@@ -349,30 +409,6 @@
     <published>2026-11-30T21:00:00Z</published>
     <updated>2026-11-30T21:00:00Z</updated>
     <summary type="text">The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130</id>
-    <title>🤖 A new model helps AI and humans team up effectively</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"/>
-    <published>2026-11-30T05:00:00Z</published>
-    <updated>2026-11-30T05:00:00Z</updated>
-    <summary type="text">MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124</id>
-    <title>🤖 Agentic system personalizes physical controls to help users “DJ their art”</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124"/>
-    <published>2026-11-24T19:30:00Z</published>
-    <updated>2026-11-24T19:30:00Z</updated>
-    <summary type="text">“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.</summary>
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
