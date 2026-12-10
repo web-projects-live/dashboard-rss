@@ -2,13 +2,226 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://web-projects-live.github.io/dashboard-rss/feed.xml</id>
   <title>HA News Feed — Pokémon GO, Brawl Stars &amp; AI</title>
-  <updated>2026-12-09T05:21:07Z</updated>
+  <updated>2026-12-10T01:13:37Z</updated>
   <link rel="alternate" href="https://web-projects-live.github.io/dashboard-rss/"/>
   <link rel="self" href="https://web-projects-live.github.io/dashboard-rss/feed.xml"/>
   <author>
     <name>ha-news-feed-bot</name>
   </author>
   <subtitle>Aggregated news: Pokémon GO, Brawl Stars &amp; AI</subtitle>
+  <entry>
+    <id>https://pokemongolive.com/news/paid-gifts-2026</id>
+    <title>⚡ Share the joy with paid gifts coming to Pokémon GO!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/paid-gifts-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/go-battle-league-daydream-destinations</id>
+    <title>⚡ GO Battle League: Daydream Destinations Update</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/go-battle-league-daydream-destinations"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/monthly-content-update-dec2026</id>
+    <title>⚡ December 2026 Content Update</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-dec2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/go-pass-december-2026</id>
+    <title>⚡ Egg-citing rewards await in GO Pass: December!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/go-pass-december-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026</id>
+    <title>⚡ Explore freely with Choose Your Path Timed Research during Daydream Destinations!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/tropical-paradise-2026</id>
+    <title>⚡ Make a splash during the Tropical Paradise event in Pokémon GO!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/tropical-paradise-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/pokemon-champions-celebration-event-2026</id>
+    <title>⚡ Get ready for the Pokémon Champions Celebration Event!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/pokemon-champions-celebration-event-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
+    <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
+    <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
+    <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
+    <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/winter-holiday-2026</id>
+    <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
+    <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
+    <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/new-years-2027</id>
+    <title>⚡ Celebrate the start of 2027 with Pokémon GO’s New Year’s event!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/new-years-2027"/>
+    <published>2026-12-10T01:13:35Z</published>
+    <updated>2026-12-10T01:13:35Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</id>
+    <title>🤖 OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</title>
+    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"/>
+    <published>2026-12-09T23:19:04Z</published>
+    <updated>2026-12-09T23:19:04Z</updated>
+    <summary type="text">OpenAI detailed new safeguards in ChatGPT to intervene in conversations that &quot;show persistent and concerning interest in violence,&quot; including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 </summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209</id>
+    <title>🤖 Tackling society’s biggest challenges with interdisciplinary expertise</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209"/>
+    <published>2026-12-09T22:15:00Z</published>
+    <updated>2026-12-09T22:15:00Z</updated>
+    <summary type="text">At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.</summary>
+    <category term="ai"/>
+    <author>
+      <name>MIT AI News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex</id>
+    <title>🤖 Here are the shipping deadlines to send your holiday gifts on time</title>
+    <link rel="alternate" href="https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex"/>
+    <published>2026-12-09T20:00:00Z</published>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <summary type="text">Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location. We’ve all been there, and we’d like to help as you plan your next move </summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails</id>
+    <title>🤖 YouTube now shows different thumbnails to different people</title>
+    <link rel="alternate" href="https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails"/>
+    <published>2026-12-09T19:47:51Z</published>
+    <updated>2026-12-09T19:47:51Z</updated>
+    <summary type="text">The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and &quot;YouTube will show the version that resonates best with different audiences,&quot; accor</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
   <entry>
     <id>https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</id>
     <title>🤖 Data centers can produce pollution that is detectable from space, MIT study finds</title>
@@ -22,168 +235,99 @@
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/paid-gifts-2026</id>
-    <title>⚡ Share the joy with paid gifts coming to Pokémon GO!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/paid-gifts-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale</id>
+    <title>🤖 SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time</title>
+    <link rel="alternate" href="https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale"/>
+    <published>2026-12-09T18:31:46Z</published>
+    <updated>2026-12-09T18:31:46Z</updated>
+    <summary type="text">If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, t</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
+      <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/go-battle-league-daydream-destinations</id>
-    <title>⚡ GO Battle League: Daydream Destinations Update</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/go-battle-league-daydream-destinations"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare</id>
+    <title>🤖 Matthew Prince’s security warning has turned X into crypto vs. Cloudflare</title>
+    <link rel="alternate" href="https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"/>
+    <published>2026-12-09T18:20:18Z</published>
+    <updated>2026-12-09T18:20:18Z</updated>
+    <summary type="text">Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
+      <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/monthly-content-update-dec2026</id>
-    <title>⚡ December 2026 Content Update</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-dec2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://openai.com/index/violence-interventions-in-chatgpt</id>
+    <title>🤖 OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
+    <link rel="alternate" href="https://openai.com/index/violence-interventions-in-chatgpt"/>
+    <published>2026-12-09T18:00:00Z</published>
+    <updated>2026-12-09T18:00:00Z</updated>
+    <summary type="text">Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
+      <name>OpenAI Blog</name>
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/go-pass-december-2026</id>
-    <title>⚡ Egg-citing rewards await in GO Pass: December!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/go-pass-december-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209</id>
+    <title>🤖 An AI sensor can tell from thin air when someone is taking an antidepressant</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"/>
+    <published>2026-12-09T16:25:00Z</published>
+    <updated>2026-12-09T16:25:00Z</updated>
+    <summary type="text">An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
+      <name>MIT AI News</name>
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026</id>
-    <title>⚡ Explore freely with Choose Your Path Timed Research during Daydream Destinations!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/choose-your-path-daydream-destinations-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://openai.com/index/mazda-openai-automotive-design-astra</id>
+    <title>🤖 How Mazda and OpenAI are rethinking automotive design with Astra</title>
+    <link rel="alternate" href="https://openai.com/index/mazda-openai-automotive-design-astra"/>
+    <published>2026-12-09T16:00:00Z</published>
+    <updated>2026-12-09T16:00:00Z</updated>
+    <summary type="text">Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
+      <name>OpenAI Blog</name>
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/tropical-paradise-2026</id>
-    <title>⚡ Make a splash during the Tropical Paradise event in Pokémon GO!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/tropical-paradise-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209</id>
+    <title>🤖 MIT to site a Google quantum computer at its new Quantum Systems Laboratory</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"/>
+    <published>2026-12-09T11:30:00Z</published>
+    <updated>2026-12-09T11:30:00Z</updated>
+    <summary type="text">The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
+      <name>MIT AI News</name>
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/pokemon-champions-celebration-event-2026</id>
-    <title>⚡ Get ready for the Pokémon Champions Celebration Event!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/pokemon-champions-celebration-event-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209</id>
+    <title>🤖 A better way to identify unknown molecules</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"/>
+    <published>2026-12-09T10:00:00Z</published>
+    <updated>2026-12-09T10:00:00Z</updated>
+    <summary type="text">The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
+      <name>MIT AI News</name>
     </author>
   </entry>
   <entry>
-    <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
-    <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
+    <id>https://openai.com/index/how-much-water-and-electricity-does-ai-use</id>
+    <title>🤖 How much water and electricity does AI use?</title>
+    <link rel="alternate" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use"/>
+    <published>2026-12-09T09:00:00Z</published>
+    <updated>2026-12-09T09:00:00Z</updated>
+    <summary type="text">New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</summary>
+    <category term="ai"/>
     <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
-    <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
-    <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
-    <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/winter-holiday-2026</id>
-    <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
-    <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
-    <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/new-years-2027</id>
-    <title>⚡ Celebrate the start of 2027 with Pokémon GO’s New Year’s event!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/new-years-2027"/>
-    <published>2026-12-09T05:21:06Z</published>
-    <updated>2026-12-09T05:21:06Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
+      <name>OpenAI Blog</name>
     </author>
   </entry>
   <entry>
@@ -199,18 +343,6 @@
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube</id>
-    <title>🤖 Skydance&amp;#8217;s co-CEO thinks it could be as big as YouTube</title>
-    <link rel="alternate" href="https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"/>
-    <published>2026-12-08T22:37:20Z</published>
-    <updated>2026-12-08T22:37:20Z</updated>
-    <summary type="text">Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, &quot;We believe we can compete with YouTube in terms of eyeballs,&quot; as reported earlier by The Hollywoo</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208</id>
     <title>🤖 MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics</title>
     <link rel="alternate" href="https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"/>
@@ -220,78 +352,6 @@
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</id>
-    <title>🤖 Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"/>
-    <published>2026-12-08T21:31:00Z</published>
-    <updated>2026-12-08T21:31:00Z</updated>
-    <summary type="text">Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/tech/1052352/apple-robot-homeview</id>
-    <title>🤖 Apple’s robot HomeView may launch next year</title>
-    <link rel="alternate" href="https://www.theverge.com/tech/1052352/apple-robot-homeview"/>
-    <published>2026-12-08T21:25:51Z</published>
-    <updated>2026-12-08T21:25:51Z</updated>
-    <summary type="text">Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share &quot;design elements&quot; with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline</id>
-    <title>🤖 Brand-new PS5 games can ship on disc in 2028</title>
-    <link rel="alternate" href="https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"/>
-    <published>2026-12-08T20:34:50Z</published>
-    <updated>2026-12-08T20:34:50Z</updated>
-    <summary type="text">Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for thei</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</id>
-    <title>🤖 DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
-    <link rel="alternate" href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"/>
-    <published>2026-12-08T19:40:46Z</published>
-    <updated>2026-12-08T19:40:46Z</updated>
-    <summary type="text">The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/news/1052007/data-center-coalition-standards</id>
-    <title>🤖 A data center trade group set new standards for companies</title>
-    <link rel="alternate" href="https://www.theverge.com/news/1052007/data-center-coalition-standards"/>
-    <published>2026-12-08T18:46:52Z</published>
-    <updated>2026-12-08T18:46:52Z</updated>
-    <summary type="text">The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenA</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</id>
-    <title>🤖 Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
-    <link rel="alternate" href="https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"/>
-    <published>2026-12-08T18:21:20Z</published>
-    <updated>2026-12-08T18:21:20Z</updated>
-    <summary type="text">Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &quot;Humanity has lost control, collectively, over the AI we have created.&quot; The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
@@ -319,96 +379,12 @@
     </author>
   </entry>
   <entry>
-    <id>https://openai.com/index/millennium-expands-openai-access</id>
-    <title>🤖 Millennium expands access to OpenAI models and expertise</title>
-    <link rel="alternate" href="https://openai.com/index/millennium-expands-openai-access"/>
-    <published>2026-12-08T05:00:00Z</published>
-    <updated>2026-12-08T05:00:00Z</updated>
-    <summary type="text">Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207</id>
     <title>🤖 What does it mean to be a scientist in a world with AI?</title>
     <link rel="alternate" href="https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"/>
     <published>2026-12-07T14:00:00Z</published>
     <updated>2026-12-07T14:00:00Z</updated>
     <summary type="text">Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/joint-statement-recent-advances-cryptography</id>
-    <title>🤖 Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-    <link rel="alternate" href="https://openai.com/index/joint-statement-recent-advances-cryptography"/>
-    <published>2026-12-05T09:00:00Z</published>
-    <updated>2026-12-05T09:00:00Z</updated>
-    <summary type="text">OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/expanding-ai-access-california-government</id>
-    <title>🤖 Expanding AI access for California’s public servants</title>
-    <link rel="alternate" href="https://openai.com/index/expanding-ai-access-california-government"/>
-    <published>2026-12-04T16:00:00Z</published>
-    <updated>2026-12-04T16:00:00Z</updated>
-    <summary type="text">Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</id>
-    <title>🤖 Could AI be used to predict pregnancy complications?</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"/>
-    <published>2026-12-03T22:00:00Z</published>
-    <updated>2026-12-03T22:00:00Z</updated>
-    <summary type="text">Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203</id>
-    <title>🤖 Seeing the future with enterprise AI</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"/>
-    <published>2026-12-03T21:35:00Z</published>
-    <updated>2026-12-03T21:35:00Z</updated>
-    <summary type="text">For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/children-ai-and-chatbots-1201</id>
-    <title>🤖 Children, AI, and chatbots</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/children-ai-and-chatbots-1201"/>
-    <published>2026-12-01T22:00:00Z</published>
-    <updated>2026-12-01T22:00:00Z</updated>
-    <summary type="text">During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201</id>
-    <title>🤖 A new form of memory helps robots learn complex skills</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"/>
-    <published>2026-12-01T21:35:00Z</published>
-    <updated>2026-12-01T21:35:00Z</updated>
-    <summary type="text">The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.</summary>
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
