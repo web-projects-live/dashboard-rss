@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://web-projects-live.github.io/dashboard-rss/feed.xml</id>
   <title>HA News Feed — Pokémon GO, Brawl Stars &amp; AI</title>
-  <updated>2026-12-17T18:50:37Z</updated>
+  <updated>2026-12-18T00:15:17Z</updated>
   <link rel="alternate" href="https://web-projects-live.github.io/dashboard-rss/"/>
   <link rel="self" href="https://web-projects-live.github.io/dashboard-rss/feed.xml"/>
   <author>
@@ -10,22 +10,11 @@
   </author>
   <subtitle>Aggregated news: Pokémon GO, Brawl Stars &amp; AI</subtitle>
   <entry>
-    <id>https://pokemongolive.com/news/tropical-paradise-2026</id>
-    <title>⚡ Make a splash during the Tropical Paradise event in Pokémon GO!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/tropical-paradise-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://pokemongolive.com/news/pokemon-champions-celebration-event-2026</id>
     <title>⚡ Get ready for the Pokémon Champions Celebration Event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-champions-celebration-event-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -35,8 +24,8 @@
     <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
     <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -46,8 +35,8 @@
     <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
     <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -57,8 +46,8 @@
     <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
     <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -68,8 +57,8 @@
     <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
     <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -79,8 +68,8 @@
     <id>https://pokemongolive.com/news/winter-holiday-2026</id>
     <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -90,8 +79,8 @@
     <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
     <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -101,8 +90,8 @@
     <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
     <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -112,8 +101,8 @@
     <id>https://pokemongolive.com/news/new-years-2027</id>
     <title>⚡ Celebrate the start of 2027 with Pokémon GO’s New Year’s event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/new-years-2027"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -123,8 +112,8 @@
     <id>https://pokemongolive.com/news/communitydayclassic-treecko-jan-2027</id>
     <title>⚡ January 2027 Community Day Classic: Treecko</title>
     <link rel="alternate" href="https://pokemongolive.com/news/communitydayclassic-treecko-jan-2027"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -134,8 +123,8 @@
     <id>https://pokemongolive.com/news/monthly-content-update-jan2027</id>
     <title>⚡ January Content Update &amp; Gameplay and Quality-of-Life Updates</title>
     <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-jan2027"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -145,8 +134,8 @@
     <id>https://pokemongolive.com/news/communityday-january-2027-charcadet</id>
     <title>⚡ January 2027 Community Day: Charcadet</title>
     <link rel="alternate" href="https://pokemongolive.com/news/communityday-january-2027-charcadet"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -156,8 +145,8 @@
     <id>https://pokemongolive.com/news/winter-marathon-warming-up-2027</id>
     <title>⚡ Warm up for a new year of adventure during Winter Marathon: Warming Up!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-marathon-warming-up-2027"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -167,11 +156,82 @@
     <id>https://pokemongolive.com/news/froslass-super-mega-raid-day-2027</id>
     <title>⚡ A chilling spectral presence arrives for Froslass Super Mega Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/froslass-super-mega-raid-day-2027"/>
-    <published>2026-12-17T18:50:36Z</published>
-    <updated>2026-12-17T18:50:36Z</updated>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/gmax-inteleon-returns</id>
+    <title>⚡ Gigantamax Inteleon returns in a special Max Battle event.</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/gmax-inteleon-returns"/>
+    <published>2026-12-18T00:15:15Z</published>
+    <updated>2026-12-18T00:15:15Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</id>
+    <title>🤖 NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries</title>
+    <link rel="alternate" href="https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"/>
+    <published>2026-12-17T23:52:44Z</published>
+    <updated>2026-12-17T23:52:44Z</updated>
+    <summary type="text">The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate &quot;last mile deliveries&quot; by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push n</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</id>
+    <title>🤖 Congress found a guy they’re madder at than Jensen Huang</title>
+    <link rel="alternate" href="https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"/>
+    <published>2026-12-17T21:56:23Z</published>
+    <updated>2026-12-17T21:56:23Z</updated>
+    <summary type="text">Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with &quot;LFG&quot; energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of t</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217</id>
+    <title>🤖 To adapt an AI model to a small device, keep its training notes concise</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"/>
+    <published>2026-12-17T21:00:00Z</published>
+    <updated>2026-12-17T21:00:00Z</updated>
+    <summary type="text">AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.</summary>
+    <category term="ai"/>
+    <author>
+      <name>MIT AI News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale</id>
+    <title>🤖 The latest MacBook Air is now as cheap as it was on Black Friday</title>
+    <link rel="alternate" href="https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale"/>
+    <published>2026-12-17T19:15:00Z</published>
+    <updated>2026-12-17T19:15:00Z</updated>
+    <summary type="text">Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</id>
+    <title>🤖 People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
+    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"/>
+    <published>2026-12-17T18:53:08Z</published>
+    <updated>2026-12-17T18:53:08Z</updated>
+    <summary type="text">From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips </summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
@@ -187,18 +247,6 @@
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026</id>
-    <title>🤖 Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays</title>
-    <link rel="alternate" href="https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"/>
-    <published>2026-12-17T18:12:00Z</published>
-    <updated>2026-12-17T18:12:00Z</updated>
-    <summary type="text">If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch </summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://openai.com/index/global-post-election-report</id>
     <title>🤖 Global post-election report</title>
     <link rel="alternate" href="https://openai.com/index/global-post-election-report"/>
@@ -208,78 +256,6 @@
     <category term="ai"/>
     <author>
       <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
-    <title>🤖 The Fitbit Air and Fitbit Edge are both on sale for the first time</title>
-    <link rel="alternate" href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
-    <published>2026-12-17T16:32:31Z</published>
-    <updated>2026-12-17T16:32:31Z</updated>
-    <summary type="text">For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while t</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora</id>
-    <title>🤖 The Halide camera app is now faster at capturing photos</title>
-    <link rel="alternate" href="https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"/>
-    <published>2026-12-17T15:50:56Z</published>
-    <updated>2026-12-17T15:50:56Z</updated>
-    <summary type="text">Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yest</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</id>
-    <title>🤖 Signal’s Meredith Whittaker warns AI could end private messaging within two years</title>
-    <link rel="alternate" href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"/>
-    <published>2026-12-17T15:00:00Z</published>
-    <updated>2026-12-17T15:00:00Z</updated>
-    <summary type="text">Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both A</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us</id>
-    <title>🤖 GTA VI had the biggest game launch in US history</title>
-    <link rel="alternate" href="https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us"/>
-    <published>2026-12-17T14:54:28Z</published>
-    <updated>2026-12-17T14:54:28Z</updated>
-    <summary type="text">We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's alread</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode</id>
-    <title>🤖 GTA VI has made me obsessed with virtual photography</title>
-    <link rel="alternate" href="https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode"/>
-    <published>2026-12-17T14:00:00Z</published>
-    <updated>2026-12-17T14:00:00Z</updated>
-    <summary type="text">Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been &quot;everyone is playing a different game&quot; - devoted bird-watchers, Ocean's Eleven-level heist planners, or efficient killers </summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</id>
-    <title>🤖 Who’s responsible for what an AI agent does with your money? No one’s sure</title>
-    <link rel="alternate" href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"/>
-    <published>2026-12-17T13:30:00Z</published>
-    <updated>2026-12-17T13:30:00Z</updated>
-    <summary type="text">Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
@@ -319,12 +295,12 @@
     </author>
   </entry>
   <entry>
-    <id>https://openai.com/index/the-judgement-bubble</id>
-    <title>🤖 The judgement bubble</title>
-    <link rel="alternate" href="https://openai.com/index/the-judgement-bubble"/>
+    <id>https://openai.com/index/dynamic-weird-machine-programming</id>
+    <title>🤖 Dynamic Weird Machine Programming</title>
+    <link rel="alternate" href="https://openai.com/index/dynamic-weird-machine-programming"/>
     <published>2026-12-15T18:00:00Z</published>
     <updated>2026-12-15T18:00:00Z</updated>
-    <summary type="text">Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</summary>
+    <summary type="text">OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</summary>
     <category term="ai"/>
     <author>
       <name>OpenAI Blog</name>
@@ -409,18 +385,6 @@
     <published>2026-12-09T10:00:00Z</published>
     <updated>2026-12-09T10:00:00Z</updated>
     <summary type="text">The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209</id>
-    <title>🤖 Designing deep-learning models that require less memory and power when deployed</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209"/>
-    <published>2026-12-09T05:00:00Z</published>
-    <updated>2026-12-09T05:00:00Z</updated>
-    <summary type="text">With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.</summary>
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
