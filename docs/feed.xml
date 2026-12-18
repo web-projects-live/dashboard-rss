@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://web-projects-live.github.io/dashboard-rss/feed.xml</id>
   <title>HA News Feed — Pokémon GO, Brawl Stars &amp; AI</title>
-  <updated>2026-12-18T16:34:46Z</updated>
+  <updated>2026-12-18T18:39:48Z</updated>
   <link rel="alternate" href="https://web-projects-live.github.io/dashboard-rss/"/>
   <link rel="self" href="https://web-projects-live.github.io/dashboard-rss/feed.xml"/>
   <author>
@@ -10,22 +10,11 @@
   </author>
   <subtitle>Aggregated news: Pokémon GO, Brawl Stars &amp; AI</subtitle>
   <entry>
-    <id>https://pokemongolive.com/news/pokemon-champions-celebration-event-2026</id>
-    <title>⚡ Get ready for the Pokémon Champions Celebration Event!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/pokemon-champions-celebration-event-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
     <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -35,8 +24,8 @@
     <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
     <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -46,8 +35,8 @@
     <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
     <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -57,8 +46,8 @@
     <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
     <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -68,8 +57,8 @@
     <id>https://pokemongolive.com/news/winter-holiday-2026</id>
     <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -79,8 +68,8 @@
     <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
     <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -90,8 +79,8 @@
     <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
     <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -101,8 +90,8 @@
     <id>https://pokemongolive.com/news/new-years-2027</id>
     <title>⚡ Celebrate the start of 2027 with Pokémon GO’s New Year’s event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/new-years-2027"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -112,8 +101,8 @@
     <id>https://pokemongolive.com/news/communitydayclassic-treecko-jan-2027</id>
     <title>⚡ January 2027 Community Day Classic: Treecko</title>
     <link rel="alternate" href="https://pokemongolive.com/news/communitydayclassic-treecko-jan-2027"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -123,8 +112,8 @@
     <id>https://pokemongolive.com/news/monthly-content-update-jan2027</id>
     <title>⚡ January Content Update &amp; Gameplay and Quality-of-Life Updates</title>
     <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-jan2027"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -134,8 +123,8 @@
     <id>https://pokemongolive.com/news/communityday-january-2027-charcadet</id>
     <title>⚡ January 2027 Community Day: Charcadet</title>
     <link rel="alternate" href="https://pokemongolive.com/news/communityday-january-2027-charcadet"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -145,8 +134,8 @@
     <id>https://pokemongolive.com/news/winter-marathon-warming-up-2027</id>
     <title>⚡ Warm up for a new year of adventure during Winter Marathon: Warming Up!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-marathon-warming-up-2027"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -156,8 +145,8 @@
     <id>https://pokemongolive.com/news/froslass-super-mega-raid-day-2027</id>
     <title>⚡ A chilling spectral presence arrives for Froslass Super Mega Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/froslass-super-mega-raid-day-2027"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -167,11 +156,34 @@
     <id>https://pokemongolive.com/news/gmax-inteleon-returns</id>
     <title>⚡ Gigantamax Inteleon returns in a special Max Battle event.</title>
     <link rel="alternate" href="https://pokemongolive.com/news/gmax-inteleon-returns"/>
-    <published>2026-12-18T16:34:45Z</published>
-    <updated>2026-12-18T16:34:45Z</updated>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/go-pass-january-2027</id>
+    <title>⚡ Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/go-pass-january-2027"/>
+    <published>2026-12-18T18:39:47Z</published>
+    <updated>2026-12-18T18:39:47Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218</id>
+    <title>🤖 Concerto Biosciences is tapping into the power of microbial communities</title>
+    <link rel="alternate" href="https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"/>
+    <published>2026-12-18T16:00:00Z</published>
+    <updated>2026-12-18T16:00:00Z</updated>
+    <summary type="text">The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.</summary>
+    <category term="ai"/>
+    <author>
+      <name>MIT AI News</name>
     </author>
   </entry>
   <entry>
@@ -235,12 +247,36 @@
     </author>
   </entry>
   <entry>
+    <id>https://openai.com/index/how-we-built-intelligent-ui</id>
+    <title>🤖 How we built Intelligent UI in ChatGPT</title>
+    <link rel="alternate" href="https://openai.com/index/how-we-built-intelligent-ui"/>
+    <published>2026-12-18T08:00:00Z</published>
+    <updated>2026-12-18T08:00:00Z</updated>
+    <summary type="text">Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</summary>
+    <category term="ai"/>
+    <author>
+      <name>OpenAI Blog</name>
+    </author>
+  </entry>
+  <entry>
     <id>https://openai.com/index/introducing-gpt-live-1-2</id>
     <title>🤖 Introducing GPT-Live-1.2 with full-duplex video</title>
     <link rel="alternate" href="https://openai.com/index/introducing-gpt-live-1-2"/>
     <published>2026-12-18T08:00:00Z</published>
     <updated>2026-12-18T08:00:00Z</updated>
     <summary type="text">GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
+    <category term="ai"/>
+    <author>
+      <name>OpenAI Blog</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/market-beyond-your-means</id>
+    <title>🤖 Market beyond your means</title>
+    <link rel="alternate" href="https://openai.com/index/market-beyond-your-means"/>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary type="text">Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</summary>
     <category term="ai"/>
     <author>
       <name>OpenAI Blog</name>
@@ -277,30 +313,6 @@
     <published>2026-12-17T00:00:00Z</published>
     <updated>2026-12-17T00:00:00Z</updated>
     <summary type="text">Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/business/customer-stories/deutsche-telekom-iaw</id>
-    <title>🤖 How Deutsche Telekom turns conversation into connection</title>
-    <link rel="alternate" href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"/>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary type="text">Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</id>
-    <title>🤖 How Brex is testing Daybreak to speed up security reviews</title>
-    <link rel="alternate" href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"/>
-    <published>2026-12-16T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary type="text">Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</summary>
     <category term="ai"/>
     <author>
       <name>OpenAI Blog</name>
@@ -373,18 +385,6 @@
     <published>2026-12-09T11:30:00Z</published>
     <updated>2026-12-09T11:30:00Z</updated>
     <summary type="text">The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.</summary>
-    <category term="ai"/>
-    <author>
-      <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209</id>
-    <title>🤖 A better way to identify unknown molecules</title>
-    <link rel="alternate" href="https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"/>
-    <published>2026-12-09T10:00:00Z</published>
-    <updated>2026-12-09T10:00:00Z</updated>
-    <summary type="text">The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.</summary>
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
