@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://web-projects-live.github.io/dashboard-rss/feed.xml</id>
   <title>HA News Feed — Pokémon GO, Brawl Stars &amp; AI</title>
-  <updated>2026-12-18T18:39:48Z</updated>
+  <updated>2026-12-19T00:08:07Z</updated>
   <link rel="alternate" href="https://web-projects-live.github.io/dashboard-rss/"/>
   <link rel="self" href="https://web-projects-live.github.io/dashboard-rss/feed.xml"/>
   <author>
@@ -10,33 +10,11 @@
   </author>
   <subtitle>Aggregated news: Pokémon GO, Brawl Stars &amp; AI</subtitle>
   <entry>
-    <id>https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026</id>
-    <title>⚡ The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/gigantamax-inteleon-max-battle-day-2026"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://pokemongolive.com/news/pikachus-indonesia-journey-2026</id>
-    <title>⚡ Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!</title>
-    <link rel="alternate" href="https://pokemongolive.com/news/pikachus-indonesia-journey-2026"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
-    <category term="pokemon"/>
-    <author>
-      <name>Pokémon GO Official News</name>
-    </author>
-  </entry>
-  <entry>
     <id>https://pokemongolive.com/news/clone-special-raid-day-2026</id>
     <title>⚡ Clone Pokémon strike back during Clone Special Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/clone-special-raid-day-2026"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -46,8 +24,8 @@
     <id>https://pokemongolive.com/news/live-events-ticketing-improvements-2026</id>
     <title>⚡ A refreshed ticketing experience is here—just in time for Pokémon GO Tour: Alola!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/live-events-ticketing-improvements-2026"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -57,8 +35,8 @@
     <id>https://pokemongolive.com/news/winter-holiday-2026</id>
     <title>⚡ Unwrap festive encounters during Pokémon GO’s Winter Holiday event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-holiday-2026"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -68,8 +46,8 @@
     <id>https://pokemongolive.com/news/chingling-hatch-day-2026</id>
     <title>⚡ A ringing good time awaits on Chingling Hatch Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/chingling-hatch-day-2026"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -79,8 +57,8 @@
     <id>https://pokemongolive.com/news/pokemon-go-summer-splash-2026</id>
     <title>⚡ Enjoy summer in the Southern Hemisphere with Water-type Pokémon!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/pokemon-go-summer-splash-2026"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -90,8 +68,8 @@
     <id>https://pokemongolive.com/news/new-years-2027</id>
     <title>⚡ Celebrate the start of 2027 with Pokémon GO’s New Year’s event!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/new-years-2027"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -101,8 +79,8 @@
     <id>https://pokemongolive.com/news/communitydayclassic-treecko-jan-2027</id>
     <title>⚡ January 2027 Community Day Classic: Treecko</title>
     <link rel="alternate" href="https://pokemongolive.com/news/communitydayclassic-treecko-jan-2027"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -112,8 +90,8 @@
     <id>https://pokemongolive.com/news/monthly-content-update-jan2027</id>
     <title>⚡ January Content Update &amp; Gameplay and Quality-of-Life Updates</title>
     <link rel="alternate" href="https://pokemongolive.com/news/monthly-content-update-jan2027"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -123,8 +101,8 @@
     <id>https://pokemongolive.com/news/communityday-january-2027-charcadet</id>
     <title>⚡ January 2027 Community Day: Charcadet</title>
     <link rel="alternate" href="https://pokemongolive.com/news/communityday-january-2027-charcadet"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -134,8 +112,8 @@
     <id>https://pokemongolive.com/news/winter-marathon-warming-up-2027</id>
     <title>⚡ Warm up for a new year of adventure during Winter Marathon: Warming Up!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/winter-marathon-warming-up-2027"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -145,8 +123,8 @@
     <id>https://pokemongolive.com/news/froslass-super-mega-raid-day-2027</id>
     <title>⚡ A chilling spectral presence arrives for Froslass Super Mega Raid Day!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/froslass-super-mega-raid-day-2027"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -156,8 +134,8 @@
     <id>https://pokemongolive.com/news/gmax-inteleon-returns</id>
     <title>⚡ Gigantamax Inteleon returns in a special Max Battle event.</title>
     <link rel="alternate" href="https://pokemongolive.com/news/gmax-inteleon-returns"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
@@ -167,11 +145,57 @@
     <id>https://pokemongolive.com/news/go-pass-january-2027</id>
     <title>⚡ Reshiram and the Lucky Trinket ring in the new year on the GO Pass: January!</title>
     <link rel="alternate" href="https://pokemongolive.com/news/go-pass-january-2027"/>
-    <published>2026-12-18T18:39:47Z</published>
-    <updated>2026-12-18T18:39:47Z</updated>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
     <category term="pokemon"/>
     <author>
       <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/gone-fishing-2027</id>
+    <title>⚡ Gather your crew for Wishiwashi’s debut during the Gone Fishing event!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/gone-fishing-2027"/>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://pokemongolive.com/news/type-null-and-silvally</id>
+    <title>⚡ Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!</title>
+    <link rel="alternate" href="https://pokemongolive.com/news/type-null-and-silvally"/>
+    <published>2026-12-19T00:08:05Z</published>
+    <updated>2026-12-19T00:08:05Z</updated>
+    <category term="pokemon"/>
+    <author>
+      <name>Pokémon GO Official News</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</id>
+    <title>🤖 ChatGPT’s Skydive voice control is now on Windows</title>
+    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"/>
+    <published>2026-12-18T23:04:08Z</published>
+    <updated>2026-12-18T23:04:08Z</updated>
+    <summary type="text">OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
+    </author>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</id>
+    <title>🤖 FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
+    <link rel="alternate" href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"/>
+    <published>2026-12-18T22:37:33Z</published>
+    <updated>2026-12-18T22:37:33Z</updated>
+    <summary type="text">Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these &quot;reverse acquihires&quot; say</summary>
+    <category term="ai"/>
+    <author>
+      <name>The Verge — AI</name>
     </author>
   </entry>
   <entry>
@@ -211,39 +235,15 @@
     </author>
   </entry>
   <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</id>
-    <title>🤖 Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"/>
-    <published>2026-12-18T13:00:03Z</published>
-    <updated>2026-12-18T13:00:03Z</updated>
-    <summary type="text">Anthropic says its Claude AI agents have generated &quot;tens of thousands&quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude's &quot;conjectures&quot; out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post publi</summary>
+    <id>https://openai.com/index/human-oversight-of-ai-research</id>
+    <title>🤖 Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+    <link rel="alternate" href="https://openai.com/index/human-oversight-of-ai-research"/>
+    <published>2026-12-18T11:30:00Z</published>
+    <updated>2026-12-18T11:30:00Z</updated>
+    <summary type="text">OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</summary>
     <category term="ai"/>
     <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying</id>
-    <title>🤖 In 2026, we asked what TVs were really doing with our data</title>
-    <link rel="alternate" href="https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying"/>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <summary type="text">The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it see</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day</id>
-    <title>🤖 Rivian thinks it can shrink Tesla’s self-driving lead — here’s how</title>
-    <link rel="alternate" href="https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day"/>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <summary type="text">Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relati</summary>
-    <category term="ai"/>
-    <author>
-      <name>The Verge — AI</name>
+      <name>OpenAI Blog</name>
     </author>
   </entry>
   <entry>
@@ -271,6 +271,18 @@
     </author>
   </entry>
   <entry>
+    <id>https://openai.com/index/faster-inference-with-etched</id>
+    <title>🤖 From better models to faster inference with Etched</title>
+    <link rel="alternate" href="https://openai.com/index/faster-inference-with-etched"/>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary type="text">OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</summary>
+    <category term="ai"/>
+    <author>
+      <name>OpenAI Blog</name>
+    </author>
+  </entry>
+  <entry>
     <id>https://openai.com/index/market-beyond-your-means</id>
     <title>🤖 Market beyond your means</title>
     <link rel="alternate" href="https://openai.com/index/market-beyond-your-means"/>
@@ -292,30 +304,6 @@
     <category term="ai"/>
     <author>
       <name>MIT AI News</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/global-post-election-report</id>
-    <title>🤖 Global post-election report</title>
-    <link rel="alternate" href="https://openai.com/index/global-post-election-report"/>
-    <published>2026-12-17T17:00:00Z</published>
-    <updated>2026-12-17T17:00:00Z</updated>
-    <summary type="text">OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
-    </author>
-  </entry>
-  <entry>
-    <id>https://openai.com/business/customer-stories/perfectted</id>
-    <title>🤖 PerfectTed is making AI everyone’s advantage</title>
-    <link rel="alternate" href="https://openai.com/business/customer-stories/perfectted"/>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <summary type="text">Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</summary>
-    <category term="ai"/>
-    <author>
-      <name>OpenAI Blog</name>
     </author>
   </entry>
   <entry>
