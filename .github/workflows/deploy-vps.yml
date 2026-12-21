@@ -1,0 +1,43 @@
+# Sends this site to Joel's own sites server (Oracle), alongside GitHub Pages.
+# The server checks GitHub's signed token for this repo and the main branch, so no secret is stored.
+name: Deploy to sites server
+
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**']
+  workflow_run:
+    workflows: ['Build RSS Feed']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: sites-vps
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Send the site to the sites server
+        env:
+          SITE: dashboard-rss
+          SITE_DIR: docs
+          DEPLOY_HOST: https://129-158-222-179.sslip.io
+        run: |
+          set -euo pipefail
+          tar -czf "$RUNNER_TEMP/site.tgz" --exclude=.git --exclude=.github -C "$SITE_DIR" .
+          TOKEN=$(curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sites-vps" | jq -r .value)
+          echo "::add-mask::$TOKEN"
+          curl -sSf --retry 4 --retry-all-errors --retry-delay 15 -X POST \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/gzip" \
+            --data-binary @"$RUNNER_TEMP/site.tgz" "$DEPLOY_HOST/_deploy/$SITE"
